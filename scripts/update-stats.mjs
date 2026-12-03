@@ -54,7 +54,7 @@ function render({ repos, commits, stars, followers, langs }) {
     s += `<g class="up" style="animation-delay:${(i * 0.12).toFixed(2)}s"><text x="${x}" y="108" font-size="34" font-weight="700" class="t">${Number(v).toLocaleString('en-US')}</text><text x="${x}" y="128" font-size="12" class="d">${esc(k)}</text></g>`;
   });
   const total = langs.reduce((t, [, b]) => t + b, 0) || 1;
-  const shades = [C.accent, '#22c55e', '#a1a1aa', '#71717a', '#52525b', '#3f3f46'];
+  const shades = [C.accent, '#5b8fd9', '#a1a1aa', '#71717a', '#52525b', '#3f3f46'];
   const BW = W - 64;
   s += `<clipPath id="bar"><rect x="32" y="150" width="${BW}" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="32" y="150" width="${BW}" height="10" fill="${C.panel}"/><g class="grow">`;
   let x = 32;

@@ -1,7 +1,7 @@
 // Shared SVG helpers. Pure CSS animation only (GitHub strips <script>).
 export const C = {
   bg: '#0d1117', deep: '#09090b', panel: '#161b22', border: '#27272a', line: '#30363d',
-  text: '#e6edf3', dim: '#8b949e', mute: '#6e7681', accent: '#4ade80',
+  text: '#e6edf3', dim: '#b1bac4', mute: '#8b949e', accent: '#8ab4f8',
 };
 export const FONT = "'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace";
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
